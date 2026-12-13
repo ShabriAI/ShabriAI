@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Shabri (@ShabriAI) 👋
+# Hello, I'm Shabri (@ShabriAI) 👋
 
 *I'm just a boy learning how to talk to a computer — Lifelong learner* 🧑‍💻
 </div>
