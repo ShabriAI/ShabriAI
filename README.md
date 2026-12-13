@@ -14,7 +14,7 @@ I'm still a beginner, so any guidance, tips, or advice is always welcome 🙏
 - 🦀 Just started learning **Rust**
 - 🧭 Still exploring, haven't picked a stack/field yet
 - 📫 How to reach me: [kantocode.xx@gmail.com](mailto:kantocode.xx@gmail.com)
-- 🌐 My first web: [shabri-ai.vercel.app](https://shabri-ai.vercel.app/)
+- 🌐 Portfolio: [shabri-ai.vercel.app](https://shabri-ai.vercel.app/)
 
 ### Languages and Tools:
 
